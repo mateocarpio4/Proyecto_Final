@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/jpeg" href="https://i.postimg.cc/h4p5KzFR/download.jpg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Tailwind -->
+<script src="https://cdn.tailwindcss.com"></script>
+
+<!-- Flowbite -->
+<link href="https://cdnjs.cloudflare.com/ajax/libs/flowbite/2.2.1/flowbite.min.css" rel="stylesheet" />
+<script src="https://cdnjs.cloudflare.com/ajax/libs/flowbite/2.2.1/flowbite.min.js"></script>
+
+    <title>Motos-ktm</title>
+  </head>
+  <body class="relative bg-gradient-to-b from-cyan-500 to-cyan-200">
+<!--NAV - Barra de navegacion-->
+<nav class="bg-white border-gray-200 dark:bg-gray-900 dark:border-gray-700">
+  <div class="max-w-screen-xl flex items-center justify-between mx-auto p-4">
+    <a href="#" class="flex items-center space-x-3 rtl:space-x-reverse">
+        <img src="https://i.postimg.cc/Fstq9L19/ktm.jpg" class="h-8" alt="Fila Logo"/>
+        <span class="self-center text-2xl font-serif whitespace-nowrap dark:text-white">MOTOS KTM</span>
+    </a>
+    <div class="flex items-center space-x-4">
+      <a href="/src/pages/carrito.html" class="inline-flex items-center text-white bg-orange-700 hover:bg-orange-800 box-border border border-transparent focus:ring-4 focus:ring-orange-400 font-medium leading-5 rounded-base text-sm px-3 py-2 focus:outline-none relative">
+        Carrito
+        <span id="carrito-contador" class="absolute -top-1 -right-1 bg-white text-[10px] font-bold rounded-full h-4 w-4 flex items-center justify-center text-black">0</span>
+      </a>
+      <button data-collapse-toggle="navbar-dropdown" type="button" class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm text-gray-500 rounded-lg md:hidden hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-gray-200 dark:text-gray-400 dark:hover:bg-gray-700 dark:focus:ring-gray-600" aria-controls="navbar-dropdown" aria-expanded="false">
+        <span class="sr-only">Open main menu</span>
+        <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 17 14">
+            <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M1 1h15M1 7h15M1 13h15"/>
+        </svg>
+      </button>
+    </div>
+    <div class="hidden md:flex w-full md:w-auto" id="navbar-dropdown">
+      <ul class="flex flex-col font-medium p-4 md:p-0 mt-4 border border-gray-100 rounded-lg bg-gray-50 md:space-x-8 rtl:space-x-reverse md:flex-row md:mt-0 md:border-0 md:bg-white dark:bg-gray-800 md:dark:bg-gray-900 dark:border-gray-700">
+        <li>
+          <a href="#" class="block py-2 px-3 text-white bg-orange-700 rounded-sm md:bg-transparent md:text-orange-700 md:p-0 md:dark:text-orange-500 dark:bg-orange-600 md:dark:bg-transparent" aria-current="page">HOME</a>
+        </li>
+        <li>
+          <a href="/src/pages/modelos.html" class="block py-2 px-3 text-white bg-orange-700 rounded-sm md:bg-transparent md:text-orange-700 md:p-0 md:dark:text-orange-500 dark:bg-orange-600 md:dark:bg-transparent" aria-current="page">MODELOS</a>
+        </li>
+        <li>
+          <a href="/src/pages/contacto.html" class="block py-2 px-3 text-white bg-orange-700 rounded-sm md:bg-transparent md:text-orange-700 md:p-0 md:dark:text-orange-500 dark:bg-orange-600 md:dark:bg-transparent" aria-current="page">CONTACTO</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<!--contador-->
+<span id="carrito-contador" class="absolute -top-1 -right-1 bg-orange-400 text-[10px] font-bold rounded-full h-4 w-4 flex items-center justify-center text-white">0</span>
+
+<!--Carrusel-->
+          <div id="default-carousel" class="relative w-full" data-carousel="slide">
+        <!-- Carousel wrapper -->
+          <div class="relative h-80 overflow-hidden rounded-base md:h-[675px]">
+        <!-- Item 1 -->
+          <div class="hidden duration-700 ease-in-out" data-carousel-item>
+            <img src="https://i.postimg.cc/Hk1CPNbb/PHO-BIKE-90-RE-MY24-KTM-RC-200-90-right-SALL-AEPI-V1.png" class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2" alt="MOTO">
+        </div>
+        <!-- Item 2 -->
+          <div class="hidden duration-700 ease-in-out" data-carousel-item>
+            <img src="https://i.postimg.cc/Xqj7z7mc/1-josep-garcia-260117-FIM-Super-Enduro-260117-FIM-Super-Enduro-Spain-3936.jpg" class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2" alt="MOTO">
+        </div>
+        <!-- Item 3 -->
+          <div class="hidden duration-700 ease-in-out" data-carousel-item>
+            <img src="https://i.postimg.cc/Hkp49Q6d/PHO-BIKE-90-RE-MY25-KTM-1390-Super-Adventure-S-EVO-Orange-90-Right-SALL-AEPI-V1.png" class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2" alt="MOTO">
+        </div>
+        <!-- Item 4 -->
+          <div class="hidden duration-700 ease-in-out" data-carousel-item>
+            <img src="https://i.postimg.cc/BQvn5bxs/1-DAK26-KTM-Matteo-Gebbia-Edophoto-GEB8498.jpg" class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2" alt="MOTO">
+        </div>
+    </div>
+    <!-- Slider indicators -->
+    <div class="absolute z-30 flex -translate-x-1/2 bottom-5 left-1/2 space-x-3 rtl:space-x-reverse">
+        <button type="button" class="w-3 h-3 rounded-base" aria-current="true" aria-label="Slide 1" data-carousel-slide-to="0"></button>
+        <button type="button" class="w-3 h-3 rounded-base" aria-current="false" aria-label="Slide 2" data-carousel-slide-to="1"></button>
+        <button type="button" class="w-3 h-3 rounded-base" aria-current="false" aria-label="Slide 3" data-carousel-slide-to="2"></button>
+        <button type="button" class="w-3 h-3 rounded-base" aria-current="false" aria-label="Slide 4" data-carousel-slide-to="3"></button>
+    </div>
+    <!-- Slider controls -->
+    <button type="button" class="absolute top-0 start-0 z-30 flex items-center justify-center h-full px-4 cursor-pointer group focus:outline-none" data-carousel-prev>
+        <span class="inline-flex items-center justify-center w-10 h-10 rounded-base bg-white/30 dark:bg-gray-800/30 group-hover:bg-white/50 dark:group-hover:bg-gray-800/60 group-focus:ring-4 group-focus:ring-white dark:group-focus:ring-gray-800/70 group-focus:outline-none">
+            <svg class="w-5 h-5 text-white rtl:rotate-180" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m15 19-7-7 7-7"/></svg>
+            <span class="sr-only">Previous</span>
+        </span>
+    </button>
+    <button type="button" class="absolute top-0 end-0 z-30 flex items-center justify-center h-full px-4 cursor-pointer group focus:outline-none" data-carousel-next>
+        <span class="inline-flex items-center justify-center w-10 h-10 rounded-base bg-white/30 dark:bg-gray-800/30 group-hover:bg-white/50 dark:group-hover:bg-gray-800/60 group-focus:ring-4 group-focus:ring-white dark:group-focus:ring-gray-800/70 group-focus:outline-none">
+            <svg class="w-5 h-5 text-white rtl:rotate-180" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m9 5 7 7-7 7"/></svg>
+            <span class="sr-only">Next</span>
+        </span>
+    </button>
+</div>
+
+<section class="relative bg-gradient-to-b from-cyan-500 to-cyan-200 py-20">
+<!--Acordeon-->
+<div class="max-w-8xl mx-auto space-y-4 p-6  font-sans">
+  
+  <div class="accordion-item border-b border-gray-900">
+    <button class="accordion-header w-full flex justify-between items-center py-5 text-left group">
+      <span class="text-orange-700 font-serif uppercase tracking-tighter text-2xl transition-all group-hover:pl-2">
+        Orígenes y Primeros Años (1934-1950s)
+      </span>
+      <svg class="w-6 h-6 transform transition-transform duration-300 text-orange-700" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+      </svg>
+    </button>
+    <div class="accordion-content max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+      <ul class="pb-5 space-y-3 text-gray-800">
+        <li class="flex items-center gap-3"><span class="text-orange-700">*</span> 1934: Hans Trunkenpolz funda una fábrica de metalurgia en Mattighofen, Austria, vendiendo motos DKW y autos Opel.</li>
+        <li class="flex items-center gap-3"><span class="text-orange-700">*</span> 1951: Se crea el prototipo de la primera moto KTM, la R100.</li>
+        <li class="flex items-center gap-3"><span class="text-orange-700">*</span> 1954: Comienza la producción en serie de la R100, con una pequeña producción diaria.</li>
+        <li class="flex items-center gap-3"><span class="text-orange-700">*</span> Éxito Temprano en Carreras: KTM gana su primer título nacional en 1954 y una medalla de oro en 1956, usando las carreras como banco de pruebas para su tecnología.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="accordion-item border-b border-gray-900">
+    <button class="accordion-header w-full flex justify-between items-center py-5 text-left group">
+      <span class="text-orange-700 font-serif uppercase tracking-tighter text-2xl transition-all group-hover:pl-2">
+        Crecimiento y Expansión (1960s-1980s)
+      </span>
+      <svg class="w-6 h-6 transform transition-transform duration-300 text-orange-700" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+      </svg>
+    </button>
+    <div class="accordion-content max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+      <ul class="pb-5 space-y-3 text-gray-800">
+        <li class="flex items-center gap-3"><span class="text-orange-700">*</span> 1960s: Desarrollo de bicicletas motorizadas y motos de competición.</li>
+        <li class="flex items-center gap-3"><span class="text-orange-700">*</span> 1970: Creación de la primera moto de motocross.</li>
+        <li class="flex items-center gap-3"><span class="text-orange-700">*</span> 1978: Establecimiento de KTM North America.</li>
+        <li class="flex items-center gap-3"><span class="text-orange-700">*</span> Innovación: En 1986, se convierten en la primera fábrica en ofrecer frenos de disco delanteros y traseros en motos de calle.</li>
+      </ul>
+    </div>
+  </div>
+
+
+  <div class="accordion-item border-b border-gray-900">
+    <button class="accordion-header w-full flex justify-between items-center py-5 text-left group">
+      <span class="text-orange-700 font-serif uppercase tracking-tighter text-2xl transition-all group-hover:pl-2">
+        Crecimiento y Expansión (1960s-1980s)
+      </span>
+      <svg class="w-6 h-6 transform transition-transform duration-300 text-orange-700" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+      </svg>
+    </button>
+    <div class="accordion-content max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+      <ul class="pb-5 space-y-3 text-gray-800">
+        <li class="flex items-center gap-3"><span class="text-orange-700">*</span> Quiebra: A finales de los 80 y principios de los 90, caen las ventas y la empresa se declara en quiebra en 1991.</li>
+        <li class="flex items-center gap-3"><span class="text-orange-700">*</span> División (1992): La empresa original se divide en cuatro entidades: motocicletas, bicicletas, radiadores y herramientas.</li>
+        <li class="flex items-center gap-3"><span class="text-orange-700">*</span> Renacimiento: KTM Sportmotorcycle GmbH (la división de motos) resucita la marca con nuevos modelos, como la icónica Duke.</li>
+      </ul>
+    </div>
+  </div>
+
+
+  <div class="accordion-item border-b border-gray-900">
+    <button class="accordion-header w-full flex justify-between items-center py-5 text-left group">
+      <span class="text-orange-700 font-serif uppercase tracking-tighter text-2xl transition-all group-hover:pl-2">
+        Crecimiento y Expansión (1960s-1980s)
+      </span>
+      <svg class="w-6 h-6 transform transition-transform duration-300 text-orange-700" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+      </svg>
+    </button>
+    <div class="accordion-content max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+      <ul class="pb-5 space-y-3 text-gray-800">
+        <li class="flex items-center gap-3"><span class="text-orange-700">*</span> 2007: Bajaj Auto Limited adquiere una participación mayoritaria en KTM.</li>
+        <li class="flex items-center gap-3"><span class="text-orange-700">*</span> Diversificación: Expansión a coches deportivos (KTM X-Bow) y motos eléctricas.</li>
+        <li class="flex items-center gap-3"><span class="text-orange-700">*</span> Liderazgo Off-Road: Consolidación como potencia en Motocross y Enduro, con múltiples victorias en el Rally Dakar.</li>
+        <li class="flex items-center gap-3"><span class="text-orange-700">*</span> Presencia Global: Presentes en todas las categorías del Mundial de MotoGP y destacando en el mercado mundial.</li>
+      </ul>
+    </div>
+  </div>
+
+</div>
+
+
+<div class="w-full flex justify-center mt-10">
+  <h2 class="text-5xl font-serif">LANZAMIENTOS RECIENTES</h2>
+</div>
+<br>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8 px-4 py-10 max-w-screen-xl mx-auto fade-in">
+      <!-- Lanzamiento 1 -->
+      <div class="flex flex-col items-center group cursor-pointer" data-modal-target="modal-1" data-modal-toggle="modal-1">
+          <div class="overflow-hidden mb-4">
+              <img src="https://i.postimg.cc/8C54NpSH/PHO-BIKE-90-RE-KTM-2026-naked-bikes-390-duke-black-right-side-view-SALL-AEPI-V1.png" 
+                  class="w-full h-auto transform transition-transform duration-300 group-hover:scale-105" 
+                  alt="2026 KTM 390 DUKE" loading="lazy">
+          </div>
+          <h3 class="text-xl font-bold uppercase italic">2026 KTM 390 DUKE</h3>
+          <p class="text-orange-600 font-semibold text-sm mb-4">THE CORNER ROCKET</p>
+      </div>
+      <!-- Lanzamiento 2 -->
+      <div class="flex flex-col items-center group cursor-pointer" data-modal-target="modal-2" data-modal-toggle="modal-2">
+          <div class="overflow-hidden mb-4">
+              <img src="https://i.postimg.cc/fTQvJ4X3/PHO-BIKE-90-RE-ktm-electric-bikes-sx-e5-right-side-studio-image-SALL-AEPI-V1.png" 
+                  class="w-full h-auto transform transition-transform duration-300 group-hover:scale-105" 
+                  alt="2026 KTM SX-E 5" loading="lazy">
+          </div>
+          <h3 class="text-xl font-bold uppercase italic">2026 KTM SX-E 5</h3>
+          <p class="text-orange-600 font-semibold text-sm mb-4">LEADING THE CHARGE</p>
+      </div>
+      <!-- Lanzamiento 3 -->
+      <div class="flex flex-col items-center group cursor-pointer" data-modal-target="modal-3" data-modal-toggle="modal-3">
+          <div class="overflow-hidden mb-4">
+              <img src="https://i.postimg.cc/Hkp49Q6d/PHO-BIKE-90-RE-MY25-KTM-1390-Super-Adventure-S-EVO-Orange-90-Right-SALL-AEPI-V1.png" 
+                  class="w-full h-auto transform transition-transform duration-300 group-hover:scale-105" 
+                  alt="1390 Super Adventure" loading="lazy">
+          </div>
+          <h3 class="text-xl font-bold uppercase italic text-center">2026 KTM 1390 SUPER ADVENTURE S EVO</h3>
+          <p class="text-orange-600 font-semibold text-sm mb-4">MORE IS MORE</p>
+      </div>
+    </div>
+
+    <!-- Modales para detalles de lanzamientos -->
+    <div id="modal-1" class="fixed inset-0 z-50 hidden bg-black bg-opacity-50 flex items-center justify-center">
+      <div class="bg-white dark:bg-green-300 p-6 rounded-lg max-w-md">
+        <h3 class="text-xl font-bold">2026 KTM 390 DUKE</h3>
+        <p>Detalles: La 390 DUKE es una naked bike ágil y potente, perfecta para la ciudad y la pista. ¡Descubre más!</p>
+        <button class="mt-4 px-4 py-2 bg-orange-600 text-white rounded" data-modal-close="modal-1">Cerrar</button>
+      </div>
+    </div>
+    <div id="modal-2" class="fixed inset-0 z-50 hidden bg-black bg-opacity-50 flex items-center justify-center">
+      <div class="bg-white dark:bg-green-300 p-6 rounded-lg max-w-md">
+        <h3 class="text-xl font-bold">2026 KTM SX-E 5</h3>
+        <p>Detalles: La primera moto eléctrica de KTM para motocross, con tecnología avanzada y cero emisiones.</p>
+        <button class="mt-4 px-4 py-2 bg-orange-600 text-white rounded" data-modal-close="modal-2">Cerrar</button>
+      </div>
+    </div>
+    <div id="modal-3" class="fixed inset-0 z-50 hidden bg-black bg-opacity-50 flex items-center justify-center">
+      <div class="bg-white dark:bg-green-300 p-6 rounded-lg max-w-md">
+        <h3 class="text-xl font-bold">2026 KTM 1390 SUPER ADVENTURE S EVO</h3>
+        <p>Detalles: Una adventure bike premium con motor de 1390cc, ideal para viajes largos y terrenos extremos.</p>
+        <button class="mt-4 px-4 py-2 bg-orange-600 text-white rounded" data-modal-close="modal-3">Cerrar</button>
+      </div>
+    </div>
+
+<div class="w-full flex justify-center mt-10">
+  <h2 class="text-5xl font-serif">HISTORIA DE KTM</h2>
+</div>
+
+<div class=" flex justify-center mt-10">
+  <p class="text-3xl font-serif">La historia de KTM comenzó en 1934 en Austria con Hans Trunkenpolz, como una <br> industria metalúrgica llamada Kraftfahrzeug Trunkenpolz Mattighofen, de donde <br> provienen las siglas KTM (Kronreif, Trunkenpolz, Mattighofen),  tras asociarse con <br> Ernest Kronreif. <br> <br> Tras la guerra, produjeron su primera moto en serie en 1954, la R100, y se enfocaron <br> en competición, especialmente off-road, ganando títulos nacionales y medallas en los <br> 6 días de enduro, acuñando su lema "Ready to Race". <br> <br>Tras una crisis en los 90, la empresa se dividió en 1992, resurgiendo KTM Sportmotorcycle <br> GmbH para liderar el renacimiento con nuevos modelos como la Duke y expandiéndose <br> a coches (X-Bow) y al mercado global, consolidándose como referente en rendimiento y <br> tecnología. </p>
+</div>
+</section><footer class="bg-gray-900 text-white mt-10">
+  <div class="max-w-6xl mx-auto px-4 py-6 flex flex-col md:flex-row justify-between items-center">
+    <p class="text-sm text-white">
+      2026 Motos-KTM. Todos los derechos reservados.
+    </p>
+    <div class="flex space-x-4 mt-3 md:mt-0">
+      <a href="#" class="text-white hover:text-white">Facebook</a>
+      <img src="https://i.postimg.cc/TPf6nw82/Facebook-Logo-(2019).png" alt="logo de Facebook" width="25px" height="25px">
+      <a href="#" class="text-white hover:text-white">WhatsApp</a>
+      <img src="https://i.postimg.cc/76hjNJKD/Whats-App-svg.webp" alt="logo de WhatsApp" width="25px" height="25px">
+      <a href="#" class="text-white hover:text-white">Instagram</a>
+      <img src="https://i.postimg.cc/J4j7XSyB/logo-instagram-971166-164497.avif" alt="logo de Intagram" width="25px" height="25px">
+    </div>
+  </div>
+</footer>
+
+<script type="module" src="./src/js/main.js"></script>
+</body>
+</html>

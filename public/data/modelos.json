@@ -1,0 +1,72 @@
+    [
+    {
+        "nombre": "KTM 125 Duke",
+        "imagen": "https://i.postimg.cc/LhKfm8vg/PHO-BIKE-90-RE-KTM-naked-bikes-200-duke-black-right-side-view-studio-image-SALL-AEPI-V1.png",
+        "precio": 5200
+    },
+    {
+        "nombre": "KTM 200 / 250 Duke",
+        "imagen": "https://i.postimg.cc/9FLRx1H4/PHO-BIKE-90-REVO-MY24-KTM-250-DUKE-front-right-SALL-AEPI-V1.png",
+        "precio": 6800
+    },
+    {
+        "nombre": "KTM 390 Duke",
+        "imagen": "https://i.postimg.cc/qMDqcR2n/PHO-BIKE-90-RE-KTM-2026-naked-bikes-390-duke-black-right-side-view-SALL-AEPI-V1.png",
+        "precio": 8200
+    },
+    {
+        "nombre": "KTM 790 / 990 Duke",
+        "imagen": "https://i.postimg.cc/DzTT1kpq/PHO-BIKE-90-RE-ktm-naked-bikes-990-duke-right-side-view-studio-SALL-AEPI-V1.png",
+        "precio": 13500
+    },
+    {
+        "nombre": "KTM 1390 Super Duke R EVO",
+        "imagen": "https://i.postimg.cc/yd82TVmF/PHO-BIKE-90-RE-MY24-KTM-1390-SUPER-DUKE-R-EVO-BLACK-EU-90-Right-Studio-SALL-AEPI-V1.png",
+        "precio": 21500
+    },
+    {
+        "nombre": "KTM 390 Adventure R/X",
+        "imagen": "https://i.postimg.cc/g2v0CKfK/PHO-BIKE-90-RE-MY24-KTM-390-Adventure-BLACK-90-Right-EU-SALL-AEPI-V1.png",
+        "precio": 8900
+    },
+    {
+        "nombre": "KTM 790 / 890 Adventure R",
+        "imagen": "https://i.postimg.cc/gkj8b1Dc/ktm-travel-1390-super-adventure-r-studio-image4.png",
+        "precio": 14800
+    },
+    {
+        "nombre": "KTM 1390 Super Adventure S / R / EVO",
+        "imagen": "https://i.postimg.cc/Sxysp9qd/PHO-BIKE-90-RE-KTM-1390-super-adventure-s-evo-right-side-studio-black-eu3-SALL-AEPI-V1.png",
+        "precio": 22800
+    },
+    {
+        "nombre": "2 Tiempos 125 / 200 / 250 SX",
+        "imagen": "https://i.postimg.cc/brprgVYP/PHO-BIKE-90-RE-KTM-motocross-250-sxf-factory-edition-right-side-view-SALL-AEPI-V1.png",
+        "precio": 9500
+    },
+    {
+        "nombre": "4 Tiempos 250 / 350 / 450 SX-F",
+        "imagen": "https://i.postimg.cc/L8TT3GmW/PHO-BIKE-90-RE-MY25-KTM-250-SX-f-90-right-Studio-SALL-AEPI-V1.png",
+        "precio": 11200
+    },
+    {
+        "nombre": "Modelos TBI (2T) 150 / 250 / 300 EXC",
+        "imagen": "https://i.postimg.cc/2S7DFjbr/PHO-BIKE-90-RE-KTM-enduro-300-exc-6days-right-side-studio-image-SALL-AEPI-V1.png",
+        "precio": 11800
+    },
+    {
+        "nombre": "Modelos 250 / 350 / 450 / 500 EXC-F",
+        "imagen": "https://i.postimg.cc/ryg0gsDG/PHO-BIKE-90-LI-MY24-KTM-500-EXC-F-90-LEFT-SALL-AEPI-V1.png",
+        "precio": 12500
+    },
+    {
+        "nombre": "KTM SX-E 2 / 3 / 5",
+        "imagen": "https://i.postimg.cc/brprgVYP/PHO-BIKE-90-RE-KTM-motocross-250-sxf-factory-edition-right-side-view-SALL-AEPI-V1.png",
+        "precio": 5200
+    },
+    {
+        "nombre": "KTM Freeride-E",
+        "imagen": "https://i.postimg.cc/Fs5ryQZk/PHO-BIKE-90-RE-MY24-KTM-SX-E-90-right-SALL-AEPI-V1.png",
+        "precio": 9800
+    }
+    ]
